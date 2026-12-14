@@ -1,40 +1,46 @@
 <p align="center">
   <a href="https://projects-showcase-hub.quran1.workers.dev/">
-    <img src="./assets/hero-banner.svg" alt="Youssef Osama — Youssef Studio" width="100%" />
+    <img src="./assets/hero-cinema.webp" alt="Youssef Osama — Youssef Studio 3D Animated Hero" width="100%" />
   </a>
 </p>
 
 <p align="center">
   <a href="https://projects-showcase-hub.quran1.workers.dev/">
-    <img src="https://img.shields.io/badge/LAUNCH_3D_SHOWROOM-LIVE_ON_CLOUDFLARE-E5A93B?style=for-the-badge&logo=cloudflare&logoColor=06070A" alt="Launch 3D Showroom" />
+    <img src="https://img.shields.io/badge/LAUNCH_3D_SHOWROOM-LIVE_ON_CLOUDFLARE-E5A93B?style=for-the-badge&logo=cloudflare&logoColor=06070A" alt="Launch Live 3D Showroom" />
   </a>
-  <a href="https://wa.me/201020451206?text=Hello%20Youssef%2C%20I%20checked%20out%20your%20GitHub%20profile">
-    <img src="https://img.shields.io/badge/WHATSAPP_DIRECT-%2B20_102_045_1206-10B981?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp Direct" />
+  <a href="https://wa.me/201020451206?text=Hello%20Youssef%2C%20I%20saw%20your%20GitHub%20profile">
+    <img src="https://img.shields.io/badge/WHATSAPP_DIRECT-%2B20_102_045_1206-10B981?style=for-the-badge&logo=whatsapp&logoColor=FFFFFF" alt="WhatsApp Direct" />
   </a>
-  <a href="#-live-interactive-showcase-click-to-launch">
-    <img src="https://img.shields.io/badge/EXPLORE_9_LIVE_DEMOS-WEBGL_%26_MOTION-141822?style=for-the-badge&logo=threedotjs&logoColor=F7C96D" alt="9 Live Demos" />
+  <a href="https://github.com/youssef-osama-ai?tab=repositories">
+    <img src="https://img.shields.io/badge/PRODUCTION_VAULT-54%2B_PRIVATE_REPOS-0D111A?style=for-the-badge&logo=github&logoColor=F7C96D" alt="54+ Private Repos" />
   </a>
 </p>
 
 <br />
+
+### ✦ Live 3D &amp; Motion Showreel *(Captured Real-Time from Cloudflare Edge)*
 
 <p align="center">
-  <img src="./assets/metrics-strip.svg" alt="Youssef Studio Telemetry" width="100%" />
+  <a href="https://projects-showcase-hub.quran1.workers.dev/">
+    <img src="./assets/showreel-live.webp" alt="Live Three.js 3D, Scroll Scrub & 3D Runway Showreel" width="100%" />
+  </a>
+  <br />
+  <sub><strong>Live Capture:</strong> Three.js PMREM Obsidian Gold → Liquid Chrome Shader &nbsp;·&nbsp; 60fps Sticky Canvas Scroll-Scrub &nbsp;·&nbsp; Draggable 3D Depth-Blur Runway &nbsp;—&nbsp; <a href="https://projects-showcase-hub.quran1.workers.dev/"><strong>Experience It Live ↗</strong></a></sub>
 </p>
 
 <br />
 
-### ✦ Engineering Pillars
+### ✦ Engineering Architecture &amp; Specialties
 
 <p align="center">
-  <img src="./assets/capabilities.svg" alt="Engineering Capabilities" width="100%" />
+  <img src="./assets/pillars-glass.png" alt="Youssef Studio 4 Engineering Pillars" width="100%" />
 </p>
 
 <br />
 
-### ✦ Live Interactive Showcase (Click Any Preview to Launch)
+### ✦ Interactive Showcase Gallery *(Click Any Card to Launch Live)*
 
-> Most client & R&D repositories on this account are **Private** — click any live screenshot below to experience the interactive **3D WebGL, GSAP, Scroll-Scrub, and Parallax** builds running on **Cloudflare Edge**.
+> Client, AI R&amp;D, and SaaS source repositories on this account are kept **Private** — click any live capture below to interact directly with the deployed **Cloudflare Edge** builds.
 
 <table>
   <tr>
@@ -49,11 +55,11 @@
     </td>
     <td width="50%" align="center">
       <a href="https://runway-try-the-look.quran1.workers.dev/">
-        <img src="./assets/previews/01_runway_3d.jpg" alt="3D Depth-Blurred Circular Runway" width="100%" />
+        <img src="./assets/previews/01_runway_3d.jpg" alt="ATELIER NOIR 3D Circular Runway" width="100%" />
       </a>
       <br />
       <strong>01 · ATELIER NOIR — Draggable 3D Runway</strong><br />
-      <sub><code>3D Circular Physics</code> · <code>Depth-of-Field Blur</code> · <code>Lookbook UI</code></sub><br />
+      <sub><code>3D Circular Drag</code> · <code>Depth-of-Field Blur</code> · <code>Lookbook UI</code></sub><br />
       <a href="https://runway-try-the-look.quran1.workers.dev/"><strong>Open Live Experience ↗</strong></a>
     </td>
   </tr>
@@ -89,24 +95,24 @@
     </td>
     <td width="50%" align="center">
       <a href="https://shopify-runway-nikey.quran1.workers.dev/">
-        <img src="./assets/previews/05_atelier_runway.jpg" alt="NOIR ARCHIVE Dark Runway" width="100%" />
+        <img src="./assets/previews/05_atelier_runway.jpg" alt="NOIR ARCHIVE Dark Luxury Runway" width="100%" />
       </a>
       <br />
       <strong>05 · NOIR ARCHIVE — Luxury Lookbook Suite</strong><br />
-      <sub><code>Editorial 3D Carousel</code> · <code>Instant Bundle &amp; WhatsApp CTA</code></sub><br />
+      <sub><code>Editorial 3D Carousel</code> · <code>Bundle Pricing &amp; WhatsApp CTA</code></sub><br />
       <a href="https://shopify-runway-nikey.quran1.workers.dev/"><strong>Open Live Experience ↗</strong></a>
     </td>
   </tr>
 </table>
 
 <details>
-  <summary><strong>View All 9 Live Cloudflare Edge Deployments &amp; Private Flagship Systems</strong></summary>
+  <summary><strong>Explore Complete Production Matrix (54+ Private Systems &amp; 9 Live Edge Builds)</strong></summary>
   <br />
 
-  | Category | Flagship Builds | Core Stack |
+  | Domain | Production Systems &amp; Flagships | Stack |
   | :--- | :--- | :--- |
   | **3D &amp; Kinetic Web** | [Youssef Studio Hub](https://projects-showcase-hub.quran1.workers.dev/), [VOLTEX](https://relats-toptier.quran1.workers.dev/), [VOLTEX CORP](https://relats-main.quran1.workers.dev/), [PRIME SMASH](https://allstar-burgers-emergent.quran1.workers.dev/), [FLAME HOUSE](https://allstar-burgers-portes.quran1.workers.dev/), [AURELIA](https://pear-studio-demo.quran1.workers.dev/), [ATELIER NOIR](https://runway-try-the-look.quran1.workers.dev/), [NOIR ARCHIVE](https://shopify-runway-nikey.quran1.workers.dev/), `PUBG Web 3D`, `NextGen Devs Studio` | `Three.js`, `R3F`, `GSAP`, `Lenis`, `HTML5 Canvas`, `Cloudflare Workers` |
-  | **AI &amp; Computer Vision** | `VESTRA AI` *(AR Try-On SaaS)*, `AURA-NAV` *(LiDAR-Free Spatial Audio Navigation)*, `PoolGuard AI`, `AI Workforce Surveillance`, `CropDoctor AI`, `NextGen Sales Agent`, `ICHSSAI-26 56-Agent Swarm` | `Python`, `FastAPI`, `OpenCV`, `YOLO`, `ONNX`, `Gemini Multimodal`, `Playwright` |
+  | **AI &amp; Computer Vision** | `VESTRA AI` *(AR Virtual Try-On SaaS)*, `AURA-NAV` *(LiDAR-Free Spatial Audio Navigation)*, `PoolGuard AI`, `AI Workforce Surveillance`, `CropDoctor AI`, `NextGen Sales Agent`, `ICHSSAI-26 56-Agent Swarm` | `Python`, `FastAPI`, `OpenCV`, `YOLO`, `ONNX`, `Gemini Multimodal`, `Playwright` |
   | **E-Commerce &amp; SaaS** | `NOIR LABEL`, `QAREEB` *(Proximity Loyalty)*, `Luno Store`, `Toty Sport`, `iCloth Store`, `El-Toufan Store`, `Atelier Wardrobe`, `VALENCE 3D Closet`, `ZEVON Footwear` | `Next.js 15`, `React 19`, `Hono`, `Cloudflare D1`, `Supabase`, `Prisma`, `Stripe` |
   | **Mobile &amp; Native** | `Youssef Chat` *(E2EE)*, `Yaqeen Quran`, `OnlyEngineers` *(Offline SQLite + Alarms)*, `NetScope` *(Kotlin Compose)*, `SAWT Audio` | `Flutter`, `Dart`, `Kotlin`, `Jetpack Compose`, `Capacitor`, `Firebase` |
 </details>
@@ -141,6 +147,6 @@
 
 <p align="center">
   <a href="https://wa.me/201020451206?text=مرحبا%20يوسف،%20شفت%20بروفايلك%20على%20GitHub%20وعاوز%20نبدأ%20مشروع">
-    <img src="./assets/footer-cta.svg" alt="Contact Youssef Studio on WhatsApp" width="100%" />
+    <img src="./assets/footer-cinema.webp" alt="Let's Build Something Unforgettable — Youssef Studio" width="100%" />
   </a>
 </p>
