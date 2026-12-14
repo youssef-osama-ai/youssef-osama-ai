@@ -35,49 +35,6 @@
 
 <br />
 
-### Selected Full-Stack &amp; 3D Web Work *(Click to Launch Live)*
-
-<table>
-  <tr>
-    <td width="50%" align="center">
-      <a href="https://projects-showcase-hub.quran1.workers.dev/">
-        <img src="./assets/previews/00_flagship_3d.jpg" alt="Youssef Studio 3D Hub" width="100%" />
-      </a>
-      <br />
-      <strong>Youssef Studio — 3D WebGL Hub</strong><br />
-      <sub>Three.js · GSAP · Cloudflare Edge</sub>
-    </td>
-    <td width="50%" align="center">
-      <a href="https://runway-try-the-look.quran1.workers.dev/">
-        <img src="./assets/previews/01_runway_3d.jpg" alt="Atelier Noir 3D Runway" width="100%" />
-      </a>
-      <br />
-      <strong>Atelier Noir — 3D Runway</strong><br />
-      <sub>3D Circular Physics · Depth-of-Field Blur</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" align="center">
-      <a href="https://wearebrand-showcase.quran1.workers.dev/">
-        <img src="./assets/previews/03_parallax_deck.jpg" alt="Parallax Agency Deck" width="100%" />
-      </a>
-      <br />
-      <strong>Agency Deck — Depth Parallax</strong><br />
-      <sub>Multi-Layer Mouse Parallax · CF Workers</sub>
-    </td>
-    <td width="50%" align="center">
-      <a href="https://relats-toptier.quran1.workers.dev/">
-        <img src="./assets/previews/04_voltex_macro.jpg" alt="Voltex Industrial Showcase" width="100%" />
-      </a>
-      <br />
-      <strong>Voltex — Interactive Showcase</strong><br />
-      <sub>Macro Motion · Full View / Overview</sub>
-    </td>
-  </tr>
-</table>
-
-<br />
-
 ### Tech Stack
 
 <p align="center">
